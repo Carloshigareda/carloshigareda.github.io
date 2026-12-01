@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carlos Higareda | Videographer and Editor</title>
+  <meta name="description" content="Portfolio of Carlos Higareda, videographer and editor in the Houston, TX area.">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:title" content="Carlos Higareda | Videographer and Editor">
+  <meta property="og:description" content="Commercials, social reels, events, real estate and automotive video in the Houston area.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0b'/%3E%3Cpath d='M12 9.5v13l10-6.5z' fill='%232EC4B6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav__name" href="#top" data-bind="name">Carlos Higareda</a>
+    <div class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__title" data-bind="title">Videographer and Editor</p>
+      <h1 class="hero__name" data-bind="name">Carlos Higareda</h1>
+      <p class="hero__intro" data-bind="intro"></p>
+    </div>
+    <img class="hero__photo" id="hero-photo" alt="" width="802" height="1000" hidden>
+  </header>
+
+  <main>
+    <section class="featured" aria-label="Featured reel">
+      <div class="featured__player" id="featured"></div>
+      <div class="featured__meta">
+        <h2 id="featured-title"></h2>
+        <p id="featured-role"></p>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <h2 class="section-label" id="work-heading">Work</h2>
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter videos by category"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <h2 class="section-label" id="about-heading">About</h2>
+      <div class="about__body">
+        <p class="about__text" data-bind="about"></p>
+        <div class="about__lists">
+          <div>
+            <h3>Skills</h3>
+            <ul id="skills"></ul>
+          </div>
+          <div>
+            <h3>Gear</h3>
+            <ul id="gear"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <h2 class="section-label" id="contact-heading">Contact</h2>
+      <p class="contact__lead">Have a project or a role in mind? Let's talk.</p>
+      <ul class="contact__list" id="contact-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-text"></span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-close></div>
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" data-close aria-label="Close video">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="lightbox__frame" id="lightbox-frame"></div>
+      <div class="lightbox__meta">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-role"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

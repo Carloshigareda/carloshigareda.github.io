@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "name": "Carlos Higareda",
+    "title": "Videographer and Editor",
+    "photo": "images/headshot.jpg",
+    "intro": "Eight years of shooting and cutting commercials, reels, events, real estate and cars in the Houston area.",
+    "location": "Houston, TX area",
+    "email": "charliehigareda@gmail.com",
+    "phone": "956-324-3561",
+    "instagram": "",
+    "about": "I'm a Houston-based videographer and editor with about eight years behind the camera and in the edit. I take projects from the first shot to the final export: planning, shooting, cutting, color and sound. I work with small businesses, brands, families and agents who want video that looks clean and gets watched.",
+    "skills": [
+      "Cinematography",
+      "Video editing",
+      "Color grading",
+      "Sound design and mixing",
+      "Motion graphics and captions",
+      "Short form social content",
+      "Drone and gimbal work"
+    ],
+    "gear": [
+      "Sony FX30",
+      "DaVinci Resolve Studio",
+      "Final Cut Pro",
+      "Gimbal and drone",
+      "Wireless audio kit"
+    ]
+  },
+  "featured": {
+    "video": "media/sizzle.mp4",
+    "poster": "media/sizzle-poster.jpg",
+    "vertical": true,
+    "youtubeId": "",
+    "title": "2026 Highlight Reel",
+    "role": "Shot and edited"
+  },
+  "categories": [
+    "Commercial and Ads",
+    "Social Media Reels",
+    "Events",
+    "Sports",
+    "Real Estate",
+    "Automotive"
+  ],
+  "videos": [
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Nidito Cocina Restaurant Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/nidito-ad.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Magnolia Concrete Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/magnolia-ad.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Houston Select vs Matias Almeyda FC",
+      "role": "Shot and edited",
+      "category": "Sports",
+      "thumbnail": "images/covers/houston-select.jpg"
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Spray America Enclosed Trailer Roof",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/spray-trailer.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Spray America RV Special Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/spray-rv.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Amado Solutions Remodeling",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/amado.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Tierra Encantada Facility Walkthrough",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/tierra-encantada.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Miyagi Sushi Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/miyagi.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Crave Cookie Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/crave-cookie.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Elite Barber Supply Ad",
+      "role": "Shot and edited",
+      "category": "Commercial and Ads",
+      "thumbnail": "images/covers/elite-supply.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Magnolia Concrete Dirt to Driveway",
+      "role": "Shot and edited",
+      "category": "Social Media Reels",
+      "thumbnail": "images/covers/magnolia-dirt-to-driveway.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Nidito Cocina Fall Menu",
+      "role": "Shot and edited",
+      "category": "Social Media Reels",
+      "thumbnail": "images/covers/nidito-fall-menu.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Legends Barbershop Highlight",
+      "role": "Shot and edited",
+      "category": "Social Media Reels",
+      "thumbnail": "images/covers/legends-highlight.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Wilcrest Baptist Men's Retreat Recap",
+      "role": "Shot and edited",
+      "category": "Events",
+      "thumbnail": "images/covers/mens-retreat.jpg"
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Nidito Cocina Chisme and Painting Night",
+      "role": "Shot and edited",
+      "category": "Events",
+      "thumbnail": "images/covers/nidito-event.jpg",
+      "vertical": true
+    },
+    {
+      "youtubeId": "PASTE_YOUTUBE_ID_HERE",
+      "title": "Elite Barber Supply Expo Recap",
+      "role": "Shot and edited",
+      "category": "Events",
+      "thumbnail": "images/covers/barber-expo.jpg",
+      "vertical": true
+    }
+  ]
+}
